@@ -2,6 +2,7 @@
 
 [![ANTHROPIC | SHIT COMPANY](https://mdwit.dev/anthropic-shit-company.svg)](https://mdwit.dev/anthropic/?lang=ru)
 
+That's all.
 <!--
 **kafpliz/kafpliz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
